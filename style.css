@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: none;
+}
+body::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff72;
+    backdrop-filter: blur(15px);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    padding: 10px 150px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+button{
+    color: white;
+    background: black;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+button:hover{
+    transform: scale(1.05);
+    font-style: bold;
+    background-color: rgb(36, 36, 36);
+}
+
+
+
+
+
+
+/*=============logo design is start from here==================*/
+.logo h1{
+    color:black;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.logo h1:hover{
+    opacity: 0.7;
+}
+.logo h1 span{
+    color: blue;
+}
+
+
+
+
+
+
+
+/*=============menu design is start from here==================*/
+.menu1{
+    display: flex;
+    gap: 14px;
+}
+.menu1 li{
+    list-style: none;
+    background: rgb(210, 210, 210);
+    padding: 8px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    align-items: center;
+    transition: 0.3s ease;
+}
+.menu1 li:hover{
+    transform: scale(1.05);
+    font-style: bold;
+    background-color: rgb(235, 235, 235);
+}
+.menu1 li a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+.menu2{
+    display: flex;
+    gap: 14px;
+}
+.menu2 li{
+    list-style: none;
+    background: rgb(210, 210, 210);
+    padding: 8px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    align-items: center;
+    transition: 0.3s ease;
+}
+.menu2 li:hover{
+    transform: scale(1.05);
+    font-style: bold;
+    background-color: rgb(235, 235, 235);
+}
+.menu2 li a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+/*===========hero section design is start from here=============*/
+.jsp{
+    margin: 20px auto;
+    padding: 30px 50px;
+    background: rgba(95, 0, 154, 0.167);
+    width: 350px;
+    text-align: center;
+    border-radius: 20px;
+    border: 1px solid gray;
+    backdrop-filter: blur(15px);
+}
+
+#counter{
+    color: white;
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+#plus-btn{
+    font-size: 1rem;
+    background: orange;
+    column-rule-color: white;
+    padding: 10px 25px;
+    border: 1px solid red;
+}
+#minus-btn{
+    font-size: 1rem;
+    background: orange;
+    column-rule-color: white;
+    padding: 10px 25px;
+    border: 1px solid red;
+}
+#plus-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+#minus-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+#plus-btn:hover{
+    background: orangered;
+}
+#minus-btn:hover{
+    background: orangered;
+}
+
+
+
+
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    gap: 50px;
+    padding: 0 150px;
+    align-items: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 1)), url(/hero-main-bg.jpg);
+    height: 700px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.hero-info{
+    flex: 2;
+    flex-direction: column;
+    gap: 15px;
+}
+.hero-info h1{
+    color: white;
+}
+
+.hero-info p{
+    color: rgb(206, 206, 206);
+    width: 80%;
+}
+.hero-info .BuyNow{
+    margin-top: 60px;
+}
+
+
+.hero-img{
+    flex: 1;
+}
+.hero-img img{
+    width: 100%;
+}
+
+
+
+
+/*===========hero section design is start from here=============*/
+.scroll-button{
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    padding: 42px 150px;
+    align-items: center;
+    background: rgb(234, 234, 234);
+}
+
+.scroll-button h2{
+    color: black;
+    font-size: 1.5rem;
+}
+.scroll-button .sp-text{
+    color: white;
+    background: blue;
+    padding: 10px 25px;
+}
+
+
+
